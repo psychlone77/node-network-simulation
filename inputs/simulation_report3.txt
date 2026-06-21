@@ -1,0 +1,1074 @@
+NODE NETWORK SIMULATION REPORT
+================================
+Input file: inputs/input3.txt
+Total lifetime: 81 ticks
+Groups formed: 3
+Steps recorded: 81
+
+STEP 0
+--------------------------------
+Events:
+  - Initial topology established with 3 groups and 3 leaders.
+  - Leaders: Node 01, Node 04, Node 07.
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0075 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0078 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0072 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0080 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0083 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0082 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0079 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0088 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 1
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0074 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0075 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0071 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0079 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0080 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0081 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0078 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0085 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 2
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0073 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0074 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0070 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0078 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0079 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0080 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0077 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0084 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 3
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0072 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0073 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0069 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0077 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0078 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0079 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0076 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0083 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 4
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0071 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0072 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0068 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0076 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0077 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0078 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0075 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0082 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 5
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0070 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0071 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0067 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0075 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0076 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0077 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0074 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0081 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 6
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0069 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0070 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0066 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0074 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0075 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0076 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0073 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0080 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 7
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0068 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0069 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0065 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0073 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0074 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0075 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0072 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0079 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 8
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0067 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0068 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0064 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0072 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0073 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0074 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0071 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0078 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 9
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0066 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0067 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0063 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0071 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0072 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0073 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0070 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0077 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 10
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0065 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0066 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0062 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0070 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0071 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0072 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0069 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0076 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 11
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0064 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0063 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0061 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0069 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0068 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0071 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0068 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0073 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 12
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0063 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0062 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0060 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0068 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0067 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0070 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0067 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0072 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 13
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0062 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0061 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0059 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0067 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0066 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0069 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0066 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0071 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 14
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0061 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0060 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0058 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0066 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0065 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0068 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0065 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0070 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 15
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0060 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0059 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0057 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0065 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0064 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0067 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0064 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0069 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 16
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0059 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0058 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0056 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0064 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0063 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0066 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0063 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0068 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 17
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0058 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0057 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0055 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0063 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0062 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0065 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0062 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0067 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 18
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0057 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0056 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0054 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0062 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0061 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0064 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0061 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0066 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 19
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0056 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0055 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0053 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0061 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0060 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0063 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0060 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0065 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 20
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0055 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0054 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0052 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0060 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0059 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0062 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0059 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0064 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 21
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0054 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0051 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0051 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0059 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0056 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0061 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0058 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0061 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 22
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0053 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0050 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0050 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0058 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0055 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0060 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0057 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0060 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 23
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0052 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0049 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0049 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0057 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0054 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0059 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0056 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0059 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 24
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0051 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0048 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0048 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0056 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0053 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0058 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0055 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0058 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 25
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0050 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0047 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0047 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0055 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0052 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0057 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0054 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0057 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 26
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0049 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0046 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0046 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0054 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0051 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0056 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0053 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0056 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 27
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0048 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0045 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0045 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0053 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0050 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0055 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0052 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0055 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 28
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0047 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0044 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0044 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0052 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0049 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0054 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0051 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0054 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 29
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0046 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0043 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0043 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0051 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0048 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0053 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0050 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0053 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 30
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0045 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0042 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0042 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0050 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0047 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0052 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0049 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0052 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 31
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0044 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0039 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0041 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0049 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0044 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0051 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0048 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0049 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 32
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0043 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0038 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0040 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0048 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0043 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0050 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0047 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0048 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 33
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0042 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0037 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0039 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0047 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0042 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0049 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0046 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0047 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 34
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0041 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0036 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0038 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0046 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0041 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0048 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0045 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0046 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 35
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0040 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0035 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0037 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0045 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0040 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0047 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0044 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0045 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 36
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0039 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0034 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0036 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0044 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0039 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0046 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0043 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0044 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 37
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0038 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0033 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0035 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0043 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0038 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0045 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0042 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0043 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 38
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0037 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0032 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0034 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0042 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0037 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0044 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0041 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0042 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 39
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0036 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0031 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0033 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0041 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0036 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0043 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0040 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0041 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 40
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0035 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0030 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0032 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0040 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0035 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0042 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0039 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0040 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 41
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0034 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0027 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0031 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0039 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0032 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0041 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0038 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0037 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 42
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0033 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0026 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0030 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0038 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0031 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0040 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0037 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0036 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 43
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0032 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0025 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0029 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0037 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0030 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0039 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0036 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0035 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 44
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0031 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0024 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0028 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0036 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0029 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0038 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0035 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0034 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 45
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0030 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0023 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0027 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0035 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0028 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0037 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0034 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0033 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 46
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0029 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0022 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0026 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0034 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0027 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0036 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0033 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0032 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 47
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0028 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0021 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0025 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0033 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0026 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0035 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0032 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0031 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 48
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0027 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0020 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0024 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0032 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0025 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0034 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0031 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0030 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 49
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0026 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0019 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0023 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0031 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0024 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0033 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0030 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0029 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 50
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0025 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0018 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0022 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0030 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0023 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0032 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0029 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0028 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 51
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0024 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0015 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0021 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0029 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0020 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0031 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0028 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0025 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 52
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0023 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0014 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0020 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0028 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0019 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0030 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0027 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0024 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 53
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0022 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0013 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0019 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0027 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0018 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0029 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0026 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0023 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 54
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0021 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0012 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0018 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0026 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0017 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0028 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0025 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0022 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 55
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0020 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0011 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0017 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0025 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0016 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0027 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0024 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0021 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 56
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0019 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0010 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0016 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0024 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0015 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0026 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0023 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0020 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 57
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0018 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0009 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0015 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0023 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0014 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0025 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0022 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0019 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 58
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0017 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0008 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0014 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0022 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0013 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0024 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0021 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0018 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 59
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0016 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0007 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0013 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0021 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0012 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0023 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0020 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0017 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 60
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0015 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0006 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0012 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0020 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0011 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0022 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0019 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0016 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 61
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0014 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0003 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0011 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0019 | Grp: 1 | HB: 11 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0008 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0021 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0018 | Grp: 2 | HB: 11 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0013 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 62
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0013 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0002 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0010 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0018 | Grp: 1 | HB: 10 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0007 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0020 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0017 | Grp: 2 | HB: 10 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0012 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 63
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0012 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 01 | Pos: (003.0, 004.0) | Energy: 0001 | Grp: 1 | HB: 0 | Election: No | LEADER (Self)
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0009 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0017 | Grp: 1 | HB: 9 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0006 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0019 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0016 | Grp: 2 | HB: 9 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0011 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 64
+--------------------------------
+Events:
+  - Node 01 died.
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0011 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 01 | DEAD
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0008 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0016 | Grp: 1 | HB: 8 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0005 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0018 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0015 | Grp: 2 | HB: 8 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0010 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 65
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0010 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 01 | DEAD
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0007 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0015 | Grp: 1 | HB: 7 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0004 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0017 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0014 | Grp: 2 | HB: 7 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0009 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 66
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0009 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 01 | DEAD
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0006 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0014 | Grp: 1 | HB: 6 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0003 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0016 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0013 | Grp: 2 | HB: 6 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0008 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 67
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0008 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 01 | DEAD
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0005 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0013 | Grp: 1 | HB: 5 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0002 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0015 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0012 | Grp: 2 | HB: 5 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0007 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 68
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0007 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 01 | DEAD
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0004 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0012 | Grp: 1 | HB: 4 | Election: No | Follower (01)
+  Node 04 | Pos: (050.0, 050.0) | Energy: 0001 | Grp: 2 | HB: 0 | Election: No | LEADER (Self)
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0014 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0011 | Grp: 2 | HB: 4 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0006 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 69
+--------------------------------
+Events:
+  - Node 04 died.
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0006 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 01 | DEAD
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0003 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0011 | Grp: 1 | HB: 3 | Election: No | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0013 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0010 | Grp: 2 | HB: 3 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0005 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 70
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0005 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 01 | DEAD
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0002 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0010 | Grp: 1 | HB: 2 | Election: No | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0012 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0009 | Grp: 2 | HB: 2 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0004 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 71
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0004 | Grp: 1 | HB: 1 | Election: No | Follower (01)
+  Node 01 | DEAD
+  Node 02 | Pos: (-06.0, 002.0) | Energy: 0001 | Grp: 1 | HB: 1 | Election: No | Follower (01)
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0009 | Grp: 1 | HB: 1 | Election: No | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0011 | Grp: 2 | HB: 1 | Election: No | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0008 | Grp: 2 | HB: 1 | Election: No | Follower (04)
+  Node 07 | Pos: (100.0, 100.0) | Energy: 0001 | Grp: 3 | HB: 0 | Election: No | LEADER (Self)
+
+STEP 72
+--------------------------------
+Events:
+  - Node 00 started an election after missing a heartbeat from Node 01.
+  - Node 02 died.
+  - Node 03 started an election after missing a heartbeat from Node 01.
+  - Node 05 started an election after missing a heartbeat from Node 04.
+  - Node 06 started an election after missing a heartbeat from Node 04.
+  - Node 07 died.
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0003 | Grp: 1 | HB: 0 | Election: 8 | Follower (01)
+  Node 01 | DEAD
+  Node 02 | DEAD
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0008 | Grp: 1 | HB: 0 | Election: 8 | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0010 | Grp: 2 | HB: 0 | Election: 7 | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0007 | Grp: 2 | HB: 0 | Election: 8 | Follower (04)
+  Node 07 | DEAD
+
+STEP 73
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0002 | Grp: 1 | HB: 0 | Election: 7 | Follower (01)
+  Node 01 | DEAD
+  Node 02 | DEAD
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0007 | Grp: 1 | HB: 0 | Election: 7 | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0009 | Grp: 2 | HB: 0 | Election: 6 | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0006 | Grp: 2 | HB: 0 | Election: 7 | Follower (04)
+  Node 07 | DEAD
+
+STEP 74
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | Pos: (000.0, 000.0) | Energy: 0001 | Grp: 1 | HB: 0 | Election: 6 | Follower (01)
+  Node 01 | DEAD
+  Node 02 | DEAD
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0006 | Grp: 1 | HB: 0 | Election: 6 | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0008 | Grp: 2 | HB: 0 | Election: 5 | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0005 | Grp: 2 | HB: 0 | Election: 6 | Follower (04)
+  Node 07 | DEAD
+
+STEP 75
+--------------------------------
+Events:
+  - Node 00 died.
+Nodes:
+  Node 00 | DEAD
+  Node 01 | DEAD
+  Node 02 | DEAD
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0005 | Grp: 1 | HB: 0 | Election: 5 | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0007 | Grp: 2 | HB: 0 | Election: 4 | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0004 | Grp: 2 | HB: 0 | Election: 5 | Follower (04)
+  Node 07 | DEAD
+
+STEP 76
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | DEAD
+  Node 01 | DEAD
+  Node 02 | DEAD
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0004 | Grp: 1 | HB: 0 | Election: 4 | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0006 | Grp: 2 | HB: 0 | Election: 3 | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0003 | Grp: 2 | HB: 0 | Election: 4 | Follower (04)
+  Node 07 | DEAD
+
+STEP 77
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | DEAD
+  Node 01 | DEAD
+  Node 02 | DEAD
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0003 | Grp: 1 | HB: 0 | Election: 3 | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0005 | Grp: 2 | HB: 0 | Election: 2 | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0002 | Grp: 2 | HB: 0 | Election: 3 | Follower (04)
+  Node 07 | DEAD
+
+STEP 78
+--------------------------------
+Events: none
+Nodes:
+  Node 00 | DEAD
+  Node 01 | DEAD
+  Node 02 | DEAD
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0002 | Grp: 1 | HB: 0 | Election: 2 | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0004 | Grp: 2 | HB: 0 | Election: 1 | Follower (04)
+  Node 06 | Pos: (045.0, 050.0) | Energy: 0001 | Grp: 2 | HB: 0 | Election: 2 | Follower (04)
+  Node 07 | DEAD
+
+STEP 79
+--------------------------------
+Events:
+  - Node 06 died.
+Nodes:
+  Node 00 | DEAD
+  Node 01 | DEAD
+  Node 02 | DEAD
+  Node 03 | Pos: (002.0, -05.0) | Energy: 0001 | Grp: 1 | HB: 0 | Election: 1 | Follower (01)
+  Node 04 | DEAD
+  Node 05 | Pos: (052.0, 048.0) | Energy: 0003 | Grp: 2 | HB: 0 | Election: 0 | Follower (04)
+  Node 06 | DEAD
+  Node 07 | DEAD
+
+STEP 80
+--------------------------------
+Events:
+  - Node 03 died.
+  - Node 05 died.
+  - Node 05 became leader of group 2.
+Nodes:
+  Node 00 | DEAD
+  Node 01 | DEAD
+  Node 02 | DEAD
+  Node 03 | DEAD
+  Node 04 | DEAD
+  Node 05 | DEAD
+  Node 06 | DEAD
+  Node 07 | DEAD
