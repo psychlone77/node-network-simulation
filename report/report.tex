@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\geometry{a4paper, left=0.6in, right=0.6in, top=0.7in, bottom=0.7in}
+\usepackage[hidelinks,bookmarks=true]{hyperref}
+\usepackage{bookmark}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{tikz-cd}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage{float}
+\usepackage{float}
+\usepackage{tikz}
+\usepackage{listings}
+\usepackage{enumitem}
+\setlist{itemsep=1pt, topsep=2pt}
+\usetikzlibrary{positioning, arrows.meta}
+
+\setcounter{secnumdepth}{-2} 
+\setcounter{tocdepth}{2}
+
+\usepackage{titling}
+\pretitle{
+\begin{center}\LARGE\bfseries}
+  \posttitle{\par
+\end{center}\vskip -0.6em}
+\newcommand{\subtitle}[1]{%
+  \posttitle{%
+    \par
+  \end{center}\vskip -1em%
+  \begin{center}\large #1\par%
+  \end{center}\vskip -0.3em%
+}%
+}
+
+\title{Programming Assignment (Project)}
+\subtitle{CS42623 Distributed Systems}
+\author{Nithika Dias - 210125B \\ Nisith Dissanayake - 210144G}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+The objective of this assignment is to make sure a node network survives as long as possible given some constraints.
+But first we will go over some assumptions we made when doing this assignment. Then we will go over the steps.
+\section{Assumptions}
+
+\begin{enumerate}
+    \item We assume that the nodes are stationary and do not move during the simulation.
+    \item We assume that once a groups are initialized they do not change their group membership during the simulation.
+    \item We assume each "message" transmission is a \textit{broadcast} to all nodes within the transmission range of 20 euclidean distance units. This
+    emulates a generic wireless communication where a message sent by a node can be "heard" by all nodes within a certain range.
+    \item We assume each \textit{broadcast} therefore only costs 2 energy units for the sender as mentioned, regardless of how many nodes receive it,
+    and that receiving a message costs nothing.
+    \item We assume all Node and Group IDs are unique when assigning during initialization.
+\end{enumerate}
+
+\section{Network and Leader Initialization}
+
+The assignment allowed us to initialize the network groups and leaders the way we wanted. Since our goal is to maximize the network
+life span, and sending messages costs a lot of energy, we need a way to minimize the number of messages sent as much as possible.
+
+Also since we assume that once the groups are formed, they do not change, we have to ensure that all members of a group
+can reach each other. Since there is a limit of 20 units from the group leader to the nodes, we have to ensure that,
+if the leader dies, any other node can take over.
+
+\subsection{The Sub-Radius Constraint}
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.5\textwidth]{node-circle.png}
+    \caption{When initial leader radius is 10, we ensure remaining nodes can still 'hear' each other}
+\end{figure}
+
+A greedy approach would be to let leaders group every node within the full 20-unit transmission radius. The \textit{challenge} there is
+geometric, two followers could each be up to 20 units from the leader but up to 40 units from each other. That means if such a leader dies, an election broadcast from one follower may never reach the other, splitting the group which violates are second assumption.
+
+To avoid this, we restrict \emph{initial} group formation to a radius of 10 units around each leader, even though the underlying
+transmission range is 20. That means any two followers in the same group are then at most 20 units apart. This constraint costs us a small amount of potential group size.
+
+\subsection{Energy-Weighted Clustering}
+
+Choosing good initial leaders matters because a leader is the one node in a group that pays the recurring cost of broadcasting,
+so a leader that dies quickly forces constant re-election. At time-step 0,
+before any groups are formed, every we compute a fitness score over its unassigned neighbours within the 10-unit sub-radius:
+\begin{equation*}
+    \text{fitness}(n) = \big(|\text{Unassigned Neighbours}(n)| + 1\big) \times \text{InitialEnergy}(n)
+\end{equation*}
+This means nodes that are both cover many other nodes and have high energy to
+survive long as a leader. We greedily pick the highest-fitness node as a leader, assign it and every unassigned neighbour within
+the sub-radius to its group, then repeat among the remaining unassigned nodes until every node is either a leader or a follower.
+Nodes with no neighbours within range simply become singleton groups, acting as their own leader.
+
+\subsection{The "Silent Join" Protocol}
+
+Once leaders are chosen, they still need to inform their chosen followers of the grouping. The straightforward way is a
+\texttt{GROUP\_INVITE} broadcast from the leader followed by an \texttt{ACCEPT\_INVITE} reply from each follower, but this doubles
+the cost of group formation for no real benefit. Since we decides groups centrally we don't need this. We therefore use a one-way "Silent Join" where leaders broadcast a single
+\texttt{GROUP\_INVITE} (with its energy and position) at time-step 0, and every nod
+
+\textbf{Therefore after initialization all leaders will loose 2 units of energy.}
+
+\subsubsection{Tie-Breaker}
+If a node receives more than 1 group invite, it selects the group based on distant to leader, then energy level of leader, if both are same selects the lowest ID leader.
+
+\section{Leader Heartbeat}
+
+For nodes to know if leader is still alive, the leader periodically sends a HEARTBEAT message, decided by DELAY which we can set. All group members have a TIMEOUT where if they dont receive a HEARBEAT message they begin a timer for which after they will start an election. This means leader will loose 2 units every HEARTBEAT message. 
+
+\subsubsection{Alternative}
+We tried to make it more direct by making nodes track leaders energy level, since they receive the energy at the start, and they keep reducing by 1 until leader dies. This was viable since nodes to message each other unless there is an election. But this is not a normal distributed system since, if the leader randomly dies nodes have no way to no.
+
+\section{Proportional Backoff Election}
+
+When several followers realise their leader has died, allowing all of them to broadcast \texttt{NEW\_LEADER} at
+once would waste energy on redundant messages and risk collisions. Instead, each follower computes a backoff timer that maps
+its own remaining energy onto a fixed 10-tick (can be changed) window:
+\begin{equation*}
+    \text{Timer} = \left\lfloor \left(1 - \frac{\text{CurrentEnergy}}{\text{LeaderInitialEnergy}}\right) \times 10 \right\rfloor
+\end{equation*}
+A follower with more residual energy gets a smaller timer and therefore broadcasts \texttt{NEW\_LEADER} sooner, while
+lower-energy followers wait longer. Once the highest-energy follower's broadcast is heard, every other follower in the group
+cancels its own pending timer and simply updates its records to point to the new leader, avoiding any further election
+messages that tick. This way, of all the nodes capable of becoming leader, the one best able to sustain the role
+(most energy left) takes over, which keeps the group alive longer on average than a random or first-to-notice election.
+
+\subsubsection{Tie-Breaker}
+
+Because the backoff timer is computed from energy levels that are integers and capped at a small 10-tick window, it is
+possible, for two or more followers to land on the exact same timer value and
+broadcast \texttt{NEW\_LEADER} in the same tick. Every node that observes a collision resolves it deterministically: the follower with the
+lowest node ID among the colliding broadcasts is accepted as the new leader, and the others silently stand down. Since node
+IDs are unique to all members, this rule requires no extra communication to apply.
+
+\section{Some Downsides}
+
+Since we use a backoff timer and heartbeat delays, there are gaps in the network where there are no leaders for some groups.
+
+\section{Notes}
+
+You can adjust the constants in \texttt{classes/globals.py} to see how they affect the network's performance. For example, increasing the heartbeat delay reduces the frequency of leader broadcasts, which saves energy but risks slower failure detection.
+We have chosen the following values for our simulation:
+\begin{itemize}
+  \item \texttt{BROADCAST\_RADIUS: float = 20.0}
+  \item \texttt{SUB\_RADIUS\_JOIN: float = 10.0}
+  \item \texttt{BASELINE\_DRAIN: int = 1}
+  \item \texttt{TRANSMISSION\_COST: int = 2}
+  \item \texttt{ELECTION\_WINDOW: int = 10}
+  \item \texttt{HEARTBEAT\_TIMEOUT: int = 11}
+  \item \texttt{HEARTBEAT\_DELAY: int = 10}
+\end{itemize}
+Therefore for the input1.txt, we were able to get a lifespan of \textbf{442} ticks for the network. We also simluated with
+some more test cases, like ones with low energy, close clusters etc.
+
+\end{document}
